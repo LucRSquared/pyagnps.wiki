@@ -12,4 +12,10 @@ pyAGNPS was used for:
 - Performing zonal statistics at a catchment level for land use/land cover, and soil
 - Download and preparation of hourly NLDAS-2 data files and aggregation into daily climate data in an AnnAGNPs compatible format
 - Storing prepared watershed data into a PostgreSQL database for later retrieval and files preparation
+
+This wiki is not an exhaustive documentation of the entire code base but presents an overview of relevant and useful 
+
+## Installation
+
+[[How to install `pyagnps`|Installation]
   
