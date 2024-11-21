@@ -17,5 +17,5 @@ This wiki is not an exhaustive documentation of the entire code base but present
 
 ## Installation
 
-[[How to install `pyagnps`|Installation]
+[[How to install `pyagnps`|Installation]]
   
