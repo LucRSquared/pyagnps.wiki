@@ -2,7 +2,7 @@
 
 pyAGNPS was developed in the context of the ongoing development of [AIMS](https://aims.ncche.olemiss.edu/) (Agricultural Integrated Management System), a decision support system at a watershed scale to understand the impact of agricultural management practices on the adjacent river networks.
 
-AIMS will perform watershed simulations using USDA-ARS watershed simulation tool AnnAGNPS (_Ann_ualized _AG_riculture _N_on-_P_oint _S_ource), a pollutant loading model that simulates erosion, deposition, routing and management practices within a watershed.
+AIMS will perform watershed simulations using USDA-ARS watershed simulation tool AnnAGNPS (**Ann**ualized **AG**riculture **N**on-**P**oint **S**ource), a pollutant loading model that simulates erosion, deposition, routing and management practices within a watershed.
 
 The scripts and modules of pyAGNPS were primarily designed to assist in the collection of datasets and the preparation of input files for AnnAGNPS that traditionally have to be put together manually by gathering datasets from heterogenous sources.
 
