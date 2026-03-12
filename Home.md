@@ -18,10 +18,4 @@ This wiki is not an exhaustive documentation of the entire code base but present
 ## Installation
 
 * [[How to install install pyagnps|Installation]]
-
-## Datasets
-
-* [[Climate|Climate]]
-* [[Soil|Soil]]
-* [[Land Use / Land Cover / Management|Land-Use,-Land-Cover-&-Management]]
   
