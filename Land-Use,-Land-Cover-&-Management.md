@@ -1,1 +1,0 @@
-LULC & Management
